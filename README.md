@@ -5,6 +5,7 @@ This repository contains the configuration and documentation for Everpure storag
 ## Documentation
 
 - `docs/flashblade-setup.md` — Pure FlashBlade setup and storage configuration.
+- `docs/flashblade-ca-certificate.md` — openssl-generated realm certificate (CA:TRUE) for NFS over TLS and object-storage-proxy.
 - `docs/portworx-setup.md` — Portworx installation and validation.
 - `docs/storage-provisioning.md` — Filesystem and S3 provisioning guidance.
 - `docs/pure1.md` — Pure1 guidance.

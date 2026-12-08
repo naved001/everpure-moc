@@ -80,6 +80,8 @@ $ ansible-playbook -i inventory.yaml flashblade-realm.yaml -e fb_force_cert_rege
 
 Regeneration creates a new private key, so any client that trusts the old certificate — the `tlshd` deployment described in `portworx-setup.md`, for instance — needs the new one imported.
 
+The FlashBlade-generated certificate does not set `CA:TRUE`, so HAProxy in `object-storage-proxy` will not trust it. For realms behind the proxy, generate the certificate with openssl and import it instead: see `flashblade-ca-certificate.md`.
+
 ## Removing a realm
 
 `flashblade-realm.yaml` only creates realms. Removing a realm from `realms.yaml` leaves it on the FlashBlade, so remove it with `flashblade-realm-remove.yaml`, naming the realms explicitly:
